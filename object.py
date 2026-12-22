@@ -21,3 +21,4 @@ layer2 = Layer_Dense(5, 4)
 layer2.forward(layer1.output)
 print(layer1.output)
 print(layer2.output)
+
